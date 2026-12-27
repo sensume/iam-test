@@ -3,6 +3,17 @@
 	"shard": 0,
 	"docs": [
 		{
+			"title": "Child test",
+			"summary": "",
+			"imageData": "",
+			"id": 3,
+			"createDate": "2026-12-27T11:00:16.000Z",
+			"updateDate": "2026-12-27T11:00:18.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"tag": []
+		},
+		{
 			"title": "Draft test",
 			"summary": "",
 			"imageData": "",
@@ -19,12 +30,14 @@
 			"imageData": "",
 			"id": 1,
 			"createDate": "2026-12-27T10:41:41.000Z",
-			"updateDate": "2026-12-27T10:42:17.000Z",
+			"updateDate": "2026-12-27T11:00:21.000Z",
 			"format": "md",
 			"isDeleted": false,
 			"tag": [],
 			"version": "1.0.0",
-			"subPage": [],
+			"subPage": [
+				3
+			],
 			"enable": [
 				"toc"
 			]
