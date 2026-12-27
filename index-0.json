@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"shard": 0,
+	"docs": [
+		{
+			"title": "Inline edit test",
+			"summary": "",
+			"imageData": "",
+			"id": 1,
+			"createDate": "2026-12-27T10:41:41.000Z",
+			"updateDate": "2026-12-27T10:41:43.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"tag": []
+		}
+	]
+}

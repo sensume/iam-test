@@ -1,8 +1,8 @@
 {
 	"version": 1,
-	"generatedAt": "2026-12-25T10:42:48.669Z",
+	"generatedAt": "2026-12-27T10:41:54.546Z",
 	"shardSize": 100,
-	"shards": 0,
+	"shards": 1,
 	"labels": [
 		{
 			"name": "accessibility",
