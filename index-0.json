@@ -8,10 +8,15 @@
 			"imageData": "",
 			"id": 3,
 			"createDate": "2026-12-27T11:00:16.000Z",
-			"updateDate": "2026-12-27T11:00:18.000Z",
+			"updateDate": "2026-12-28T21:30:46.000Z",
 			"format": "md",
 			"isDeleted": false,
-			"tag": []
+			"tag": [],
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
 		},
 		{
 			"title": "Draft test",
