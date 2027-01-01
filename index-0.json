@@ -32,10 +32,10 @@
 		{
 			"title": "Inline edit test",
 			"summary": "sd",
-			"imageData": "",
+			"imageData": "https://octodex.github.com/images/minion.png \"Little Minion\"",
 			"id": 1,
 			"createDate": "2026-12-27T10:41:41.000Z",
-			"updateDate": "2027-01-01T16:22:43.000Z",
+			"updateDate": "2027-01-01T18:32:51.000Z",
 			"format": "md",
 			"isDeleted": false,
 			"tag": [],
